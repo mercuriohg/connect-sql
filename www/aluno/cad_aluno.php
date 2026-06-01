@@ -93,7 +93,7 @@
 	br{
 		line-height:2;
 	}
-</style>docker compose up -d --build
+</style>
 
 </head>
 <body>
